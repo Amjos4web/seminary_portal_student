@@ -1,0 +1,7 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+}
+.visually-hidden {
+    display: none;
+}

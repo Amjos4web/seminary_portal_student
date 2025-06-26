@@ -1,0 +1,151 @@
+a {
+	text-decoration: none;
+}
+.registration-container {
+	max-width: 1500px;
+	margin: 0 auto;
+	background: #ffffff;
+	display: flex;
+	overflow: hidden;
+	height: 100vh; /* Full viewport height */
+}
+
+.form_reg_sidebar {
+	background: #004080;
+	background-repeat: no-repeat;
+	background-size: cover;
+	color: #ffffff;
+	padding: 30px;
+	width: 40%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 100vh; /* Fixed height */
+	position: relative;
+}
+.logo-container {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 50px;
+}
+.logo img {
+	width: 50px; /* Adjust size */
+	height: auto;
+}
+.logo-text {
+	font-size: 20px;
+	font-weight: bold;
+	color: #004080;
+	text-transform: uppercase;
+}
+
+.form-section {
+	width: 60%;
+	padding: 50px 130px;
+	overflow-y: auto; /* Enable scrolling */
+	height: 100vh; /* Full height */
+}
+.form-section h3 {
+	font-weight: bold;
+}
+
+.form-section h4 {
+	font-weight: bold;
+	font-size: 18px;
+}
+
+.form-text, .button-section {
+	margin-bottom: 30px;
+}
+
+.button-section {
+	margin-bottom: 50px;
+}
+
+.button-section a {
+	color: #ffffff;
+	font-size: 14px;
+	padding: 7px 40px;
+}
+.required {
+	color: #f16202;
+}
+
+.m-10{
+	margin: 10px auto;
+}
+.m-20{
+	margin: 20px auto;
+}
+.m-30{
+	margin: 30px auto;
+}
+.btn-theme {
+	background: #018b01;
+	color: #ffffff;
+    border: none;
+}
+.text-theme {
+	color: #018b01;
+}
+a:hover {
+	color: #d3d7d3 !important;
+}
+.btn-theme:hover {
+	background-color: #6caf6c;
+	color: #ffffff;
+}
+.home-link a {
+	color: #1f7a66;
+}
+.home-link a:hover {
+	color: #333;
+}
+.pay-btn a:hover {
+	color: #f1f1f1 !important;
+}
+.error-div {
+    width: 60%;
+    margin: 10px auto;
+    color: #a94442;
+    background-color: #f2dede;
+    border-color: #ebccd1;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+.loading-img  {
+    width: 30%;
+}
+@media (max-width: 400px){
+    .error-div {
+        width: 100%;
+        margin: 0 auto;
+    }
+}
+@media screen and (max-width: 1130px){
+	.form-section {
+		padding: 30px;
+	}
+}
+@media screen and (max-width: 700px){
+	.form-section {
+		width: 100%;
+	}
+	.form_reg_sidebar {
+		display: none;
+	}
+	.logo-container{
+		margin: 10px auto;
+	}
+}
+@media screen and (max-width: 350px) {
+	.logo-text {
+		font-size: 18px;
+	}
+	.button-section a {
+		padding: 10px;
+	}
+}
