@@ -177,7 +177,6 @@ const resetPassword = async () => {
 	} else {
         try {
             const response = await store.dispatch("app/auth/resetPassword", toRaw(form));
-						console.log(response)
             if (response) {
                 Swal.fire({
                     title: "Success",
@@ -200,7 +199,7 @@ const resetPassword = async () => {
             }
         } catch (error) {
             // Commit the error to the store
-            store.commit("app/setError", error.response?.data || "An error occurred.");
+            store.commit("app/setError", error.response?.data ? error.response.data : error );
 
             // Display the stored error
             if (error.value) {

@@ -547,7 +547,9 @@ const documents = ref([])
 
 const getStudentData = async() => {
   try {
-		const response = await store.dispatch("app/dashboard/getStudentData")
+    const admission_id = userData.value.admission_id
+
+		const response = await store.dispatch("app/dashboard/getStudentData", admission_id)
 		if (response){
 			studentData.value = response.data
 		} 
@@ -568,7 +570,7 @@ const getDocumentData = async() => {
 }
 
 const reloadStudentData = async() => {
-  await getStudentData()
+  await getStudentData(admission_id)
 }
 
 if (dataFromStore) {
@@ -591,7 +593,7 @@ onMounted(async()=>{
         router.push("/student/payment/application-form/initiate");
       }, 3000);
   }
-  getDocumentData()
+  getDocumentData(admission_id)
 })
 </script>
 

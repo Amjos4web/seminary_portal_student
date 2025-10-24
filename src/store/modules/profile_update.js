@@ -232,8 +232,6 @@ export default {
             });
         },
 
-       
-
         uploadDocument( {commit}, {admission_id, formData }  ){
             
             commit(setIsLoading, true)

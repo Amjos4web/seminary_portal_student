@@ -1,7 +1,7 @@
 <template>
   <div class="container-fluid">
   	<div class="row">
-			<main class="col-md-10 ml-sm-auto col-lg-10 px-md-4 py-4">
+			<main class="col-md-10 col-lg-10 px-md-4 py-4">
                 <div class="registration-container">
 				<div class="form-section">
                     
